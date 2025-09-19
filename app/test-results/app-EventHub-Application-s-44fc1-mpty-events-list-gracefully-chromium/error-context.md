@@ -1,0 +1,82 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e6]:
+      - link "EventHub" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=e9]: Discover & Register for Events
+      - generic [ref=e10]: Browse Events
+  - main [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - heading "Discover Events" [level=1] [ref=e14]
+        - paragraph [ref=e15]: Find and register for amazing events near you
+      - generic [ref=e16]:
+        - generic [ref=e18]:
+          - generic [ref=e19]:
+            - generic [ref=e20]: workshop
+            - generic [ref=e21]: Fri, Sep 26, 2025, 02:00 AM
+          - heading "React & TypeScript Workshop" [level=3] [ref=e22]
+          - generic [ref=e23]:
+            - img [ref=e24]
+            - generic [ref=e27]: Tech Hub Downtown, 123 Innovation St, Suite 500
+          - paragraph [ref=e28]: Join us for an intensive hands-on workshop where you will learn to build modern web applications using React with TypeSc...
+          - generic [ref=e29]:
+            - generic [ref=e30]: "Max: 25 people"
+            - link "View Details" [ref=e31] [cursor=pointer]:
+              - /url: /events/h6ps2ilv34u1iev
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - generic [ref=e35]: meetup
+            - generic [ref=e36]: Fri, Oct 3, 2025, 02:00 AM
+          - heading "Local Developers Meetup" [level=3] [ref=e37]
+          - generic [ref=e38]:
+            - img [ref=e39]
+            - generic [ref=e42]: Coffee & Code Cafe, 789 Developer Lane
+          - paragraph [ref=e43]: Monthly meetup for local developers to connect, share experiences, and learn from each other. This month we are focusing...
+          - generic [ref=e44]:
+            - generic [ref=e45]: "Max: 30 people"
+            - link "View Details" [ref=e46] [cursor=pointer]:
+              - /url: /events/379a01qkuwrflga
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]: workshop
+            - generic [ref=e51]: Fri, Oct 10, 2025, 02:00 AM
+          - heading "Web Design Masterclass" [level=3] [ref=e52]
+          - generic [ref=e53]:
+            - img [ref=e54]
+            - generic [ref=e57]: Design Studio, 555 Creative Blvd
+          - paragraph [ref=e58]: Learn modern web design principles from industry professionals. This masterclass covers user experience design, visual h...
+          - generic [ref=e59]:
+            - generic [ref=e60]: "Max: 20 people"
+            - link "View Details" [ref=e61] [cursor=pointer]:
+              - /url: /events/nogb0t8z50cnf6l
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: conference
+            - generic [ref=e66]: Sun, Oct 19, 2025, 02:00 AM
+          - heading "Annual Tech Conference 2024" [level=3] [ref=e67]
+          - generic [ref=e68]:
+            - img [ref=e69]
+            - generic [ref=e72]: Convention Center, 456 Conference Ave
+          - paragraph [ref=e73]: The biggest technology conference of the year is back! Join industry leaders, innovative startups, and fellow developers...
+          - generic [ref=e74]:
+            - generic [ref=e75]: "Max: 500 people"
+            - link "View Details" [ref=e76] [cursor=pointer]:
+              - /url: /events/x5htcarzqdj5dwc
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: festival
+            - generic [ref=e81]: Tue, Nov 18, 2025, 01:00 AM
+          - heading "Summer Music Festival" [level=3] [ref=e82]
+          - generic [ref=e83]:
+            - img [ref=e84]
+            - generic [ref=e87]: Riverside Park, 321 Festival Grounds
+          - paragraph [ref=e88]: Get ready for an unforgettable musical experience! Our Summer Music Festival features amazing local and international ar...
+          - generic [ref=e89]:
+            - generic [ref=e90]: "Max: 1000 people"
+            - link "View Details" [ref=e91] [cursor=pointer]:
+              - /url: /events/82dk1vjo0h4a4ea
+```
